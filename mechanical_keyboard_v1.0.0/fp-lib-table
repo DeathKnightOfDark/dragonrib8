@@ -1,0 +1,5 @@
+(fp_lib_table
+  (lib (name "switches")(type "KiCad")(uri "C:/Users/mastyuginda/Downloads/keyswitches.pretty-master")(options "")(descr ""))
+  (lib (name "Keebio-Parts")(type "KiCad")(uri "C:/Users/mastyuginda/Downloads/Keebio-Parts.pretty-master/Keebio-Parts.pretty-master")(options "")(descr ""))
+  (lib (name "my_components")(type "KiCad")(uri "${KIPRJMOD}/my_components.pretty")(options "")(descr ""))
+)
